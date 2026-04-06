@@ -1,0 +1,8 @@
+<svg width="900" height="1080" viewBox="0 0 900 1080" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="1080" rx="48" fill="#E7DED6"/>
+  <rect x="72" y="72" width="756" height="936" rx="36" fill="#FBF8F4"/>
+  <path d="M300 248C300 220.386 322.386 198 350 198H550C577.614 198 600 220.386 600 248V384C600 432.601 560.601 472 512 472H388C339.399 472 300 432.601 300 384V248Z" fill="#D0B8A7"/>
+  <path d="M332 250H568V358C568 396.66 536.66 428 498 428H402C363.34 428 332 396.66 332 358V250Z" fill="#B99079"/>
+  <path d="M246 494C269.333 457.333 337.2 384 422 384H478C562.8 384 630.667 457.333 654 494L704 588C725.579 628.568 696.188 678 650.237 678H249.763C203.812 678 174.421 628.568 196 588L246 494Z" fill="#C9A992"/>
+  <text x="450" y="960" text-anchor="middle" fill="#835E49" font-family="Arial, sans-serif" font-size="42" letter-spacing="6">COLLAR DETAIL</text>
+</svg>

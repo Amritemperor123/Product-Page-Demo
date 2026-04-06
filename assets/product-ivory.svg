@@ -1,0 +1,10 @@
+<svg width="900" height="1080" viewBox="0 0 900 1080" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="1080" rx="48" fill="#F2EADF"/>
+  <rect x="72" y="72" width="756" height="936" rx="36" fill="#FFFCF7"/>
+  <path d="M450 214C397 214 352 253 341 306L310 456C291 540 268 698 268 856H632C632 698 609 540 590 456L559 306C548 253 503 214 450 214Z" fill="#EFE6D8"/>
+  <path d="M340 328C302 356 262 428 239 520L206 650C194 685 219 722 256 722H333L340 328Z" fill="#DCD1C1"/>
+  <path d="M560 328C598 356 638 428 661 520L694 650C706 685 681 722 644 722H567L560 328Z" fill="#DCD1C1"/>
+  <rect x="398" y="167" width="104" height="95" rx="30" fill="#F6EEE3"/>
+  <path d="M356 415H544L567 874H333L356 415Z" fill="#ECE1D2"/>
+  <text x="450" y="953" text-anchor="middle" fill="#8D8377" font-family="Arial, sans-serif" font-size="42" letter-spacing="6">WINTER IVORY</text>
+</svg>

@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Atelier Form | Product Page</title>
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand-lockup">
+          <span class="eyebrow">Atelier Form</span>
+          <a class="brand" href="#">Soft Structure Collection</a>
+        </div>
+        <nav class="top-nav" aria-label="Primary">
+          <a href="#product">Shop</a>
+          <a href="#pair-well">Pair Well With</a>
+          <a href="#related-products">Related</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-inner">
+          <p class="hero-kicker">Modern essentials for layered living</p>
+          <h1>Tailored knitwear with a storefront-grade product experience.</h1>
+        </div>
+      </section>
+
+      <section class="product-section container" id="product">
+        <div class="product-layout">
+          <div class="gallery-panel">
+            <div class="gallery-stack">
+              <div class="thumbnail-list" id="thumbnailList" role="tablist" aria-label="Product images"></div>
+              <div class="main-image-frame">
+                <div class="product-badge">New Season</div>
+                <div class="zoom-hint">Hover to zoom</div>
+                <img id="mainProductImage" src="./assets/product-rose.svg" alt="Soft Weave Mockneck in Rose Clay" />
+              </div>
+            </div>
+          </div>
+
+          <div class="product-details">
+            <div class="product-meta">
+              <p class="product-category">Women / Knitwear</p>
+              <h2 id="productTitle">Soft Weave Mockneck</h2>
+              <div class="price-row">
+                <p class="price" id="productPrice">$128.00</p>
+                <p class="rating">4.8 <span>Based on 124 reviews</span></p>
+              </div>
+              <p class="product-copy">
+                An elevated mockneck sweater cut in a fluid knit with soft structure, clean finishing, and an easy drape that works across seasons.
+              </p>
+            </div>
+
+            <div class="selection-summary">
+              <span>Selected</span>
+              <p id="selectionSummary">Rose Clay / M</p>
+            </div>
+
+            <div class="variant-block">
+              <div class="block-head">
+                <h3>Colour</h3>
+                <button class="text-button" id="compareColoursButton" type="button">Compare Colours</button>
+              </div>
+              <div class="swatch-row" id="colourSwatches"></div>
+            </div>
+
+            <div class="variant-block">
+              <div class="block-head">
+                <h3>Size</h3>
+                <button class="text-button" id="sizeChartButton" type="button">Size Chart</button>
+              </div>
+              <div class="size-row" id="sizeOptions"></div>
+            </div>
+
+            <div class="purchase-panel">
+              <div class="delivery-note">
+                <strong>Delivery:</strong> Ships in 1-2 business days. Free standard shipping on orders over $150.
+              </div>
+              <div class="cta-row">
+                <button class="primary-button" type="button">Add to Cart</button>
+                <button class="secondary-button" type="button">Buy Now</button>
+              </div>
+            </div>
+
+            <div class="product-tabs">
+              <div class="tab-list" role="tablist" aria-label="Product details">
+                <button class="tab-button is-active" role="tab" aria-selected="true" aria-controls="tab-description" id="tab-button-description" data-tab="description" type="button">Description</button>
+                <button class="tab-button" role="tab" aria-selected="false" aria-controls="tab-information" id="tab-button-information" data-tab="information" type="button">Product Information</button>
+                <button class="tab-button" role="tab" aria-selected="false" aria-controls="tab-shipping" id="tab-button-shipping" data-tab="shipping" type="button">Shipping Details</button>
+              </div>
+
+              <div class="tab-panel is-active" id="tab-description" role="tabpanel" aria-labelledby="tab-button-description">
+                <p>
+                  Designed for a relaxed but tailored silhouette, the Soft Weave Mockneck pairs clean lines with a plush hand-feel. Ribbed trims and a slightly dropped shoulder make it easy to layer under a coat or over a silk base layer.
+                </p>
+              </div>
+              <div class="tab-panel" id="tab-information" role="tabpanel" aria-labelledby="tab-button-information" hidden>
+                <ul class="info-list">
+                  <li>55% merino wool, 25% organic cotton, 20% recycled nylon</li>
+                  <li>Midweight knit with soft brushed interior</li>
+                  <li>Relaxed fit with neat shoulder shaping</li>
+                  <li>Machine wash cold, dry flat</li>
+                </ul>
+              </div>
+              <div class="tab-panel" id="tab-shipping" role="tabpanel" aria-labelledby="tab-button-shipping" hidden>
+                <p>
+                  Orders dispatch from our New York studio within 48 hours. Standard delivery takes 3-5 business days in the continental U.S., with express options available at checkout.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="bundle-section container" aria-labelledby="bundle-heading">
+        <div class="section-heading">
+          <p class="eyebrow">Bundle Suggestion</p>
+          <h2 id="bundle-heading">Buy These Together</h2>
+        </div>
+        <div class="bundle-card">
+          <div class="bundle-items">
+            <article class="mini-product">
+              <img src="./assets/product-rose.svg" alt="Soft Weave Mockneck" />
+              <div><h3>Soft Weave Mockneck</h3><p>$128.00</p></div>
+            </article>
+            <span class="bundle-plus" aria-hidden="true">+</span>
+            <article class="mini-product">
+              <img src="./assets/bundle-scarf.svg" alt="Brushed Wool Scarf" />
+              <div><h3>Brushed Wool Scarf</h3><p>$54.00</p></div>
+            </article>
+            <span class="bundle-plus" aria-hidden="true">+</span>
+            <article class="mini-product">
+              <img src="./assets/bundle-bag.svg" alt="Studio Tote" />
+              <div><h3>Studio Tote</h3><p>$68.00</p></div>
+            </article>
+          </div>
+          <div class="bundle-summary">
+            <p>Bundle total</p>
+            <strong>$250.00</strong>
+            <button class="primary-button" type="button">Add Bundle to Cart</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="pair-section container" id="pair-well" aria-labelledby="pair-heading">
+        <div class="section-heading">
+          <p class="eyebrow">Complementary Products</p>
+          <h2 id="pair-heading">Pair Well With</h2>
+        </div>
+        <div class="horizontal-products" id="pairWellRow"></div>
+      </section>
+
+      <section class="related-section container" id="related-products" aria-labelledby="related-heading">
+        <div class="section-heading">
+          <p class="eyebrow">More To Explore</p>
+          <h2 id="related-heading">Related Products</h2>
+        </div>
+        <div class="related-grid" id="relatedGrid"></div>
+      </section>
+    </main>
+
+    <div class="modal" id="sizeChartModal" aria-hidden="true">
+      <div class="modal-backdrop" data-close-modal></div>
+      <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="sizeChartTitle">
+        <button class="modal-close" type="button" data-close-modal>Close</button>
+        <h2 id="sizeChartTitle">Size Chart</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Size</th><th>Bust</th><th>Waist</th><th>Length</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>XS</td><td>32-33"</td><td>24-25"</td><td>22.5"</td></tr>
+              <tr><td>S</td><td>34-35"</td><td>26-27"</td><td>23"</td></tr>
+              <tr><td>M</td><td>36-37"</td><td>28-29"</td><td>23.5"</td></tr>
+              <tr><td>L</td><td>38.5-40"</td><td>30.5-32"</td><td>24"</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal" id="compareColoursModal" aria-hidden="true">
+      <div class="modal-backdrop" data-close-modal></div>
+      <div class="modal-dialog compare-dialog" role="dialog" aria-modal="true" aria-labelledby="compareColoursTitle">
+        <button class="modal-close" type="button" data-close-modal>Close</button>
+        <h2 id="compareColoursTitle">Compare Colours</h2>
+        <p class="modal-copy">Select two or more tones to compare the palette side-by-side.</p>
+        <div class="compare-selector" id="compareSelector"></div>
+        <div class="compare-preview" id="comparePreview"></div>
+      </div>
+    </div>
+
+    <script src="./js/app.js"></script>
+  </body>
+</html>

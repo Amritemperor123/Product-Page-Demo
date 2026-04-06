@@ -1,0 +1,14 @@
+<svg width="900" height="1080" viewBox="0 0 900 1080" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="1080" rx="48" fill="#E9DDD1"/>
+  <rect x="72" y="72" width="756" height="936" rx="36" fill="#F9F4EE"/>
+  <path d="M210 270C210 234.654 238.654 206 274 206H626C661.346 206 690 234.654 690 270V810C690 845.346 661.346 874 626 874H274C238.654 874 210 845.346 210 810V270Z" fill="#D7C1B1"/>
+  <path d="M244 300H656" stroke="#B68A73" stroke-width="16" stroke-linecap="round"/>
+  <path d="M244 364H656" stroke="#B68A73" stroke-width="16" stroke-linecap="round"/>
+  <path d="M244 428H656" stroke="#B68A73" stroke-width="16" stroke-linecap="round"/>
+  <path d="M244 492H656" stroke="#B68A73" stroke-width="16" stroke-linecap="round"/>
+  <path d="M244 556H656" stroke="#B68A73" stroke-width="16" stroke-linecap="round"/>
+  <path d="M244 620H656" stroke="#B68A73" stroke-width="16" stroke-linecap="round"/>
+  <path d="M244 684H656" stroke="#B68A73" stroke-width="16" stroke-linecap="round"/>
+  <path d="M244 748H656" stroke="#B68A73" stroke-width="16" stroke-linecap="round"/>
+  <text x="450" y="960" text-anchor="middle" fill="#8A624F" font-family="Arial, sans-serif" font-size="42" letter-spacing="6">KNIT DETAIL</text>
+</svg>
